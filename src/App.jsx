@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import Navber from './components/navber'
+import Navber from './components/Navber'
 
 function App() {
 
